@@ -1,20 +1,119 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+JoyEvents — Event Management Platform
 
-# Run and deploy your AI Studio app
+JoyEvents is a web application developed for an organization to simplify event management and provide users with an intuitive event booking experience.
 
-This contains everything you need to run your app locally.
+Live Demo: https://joyevents.netlify.app/
 
-View your app in AI Studio: https://ai.studio/apps/drive/1VvUEi6Zm3v1NwTYR8y8nVQVjbeFOlJqK
+GitHub Repository: https://github.com/hmzelhmr/JoyEvents
 
-## Run Locally
+Project Overview
 
-**Prerequisites:**  Node.js
+JoyEvents is designed to bring event management and booking functionalities together in one platform.
 
+The application provides an interface for users to discover events and manage bookings, alongside administrative tools for managing events and platform content.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Key Features
+
+Event Management
+
+Create and publish events.
+
+Edit existing events.
+
+Manage event information.
+
+View and manage events through a dashboard.
+
+Booking System
+
+Browse available events.
+
+Access event booking pages.
+
+Manage the booking process.
+
+Display booking confirmation.
+
+Administration & CMS
+
+Administrative authentication.
+
+Event dashboard.
+
+Manage promotional offers.
+
+Manage website banners.
+
+User authentication and registration.
+
+Additional Features
+
+Event scanning interface.
+
+Reusable UI components.
+
+Organized application services.
+
+Responsive user interface.
+
+Technologies Used
+
+TypeScript
+
+Vite
+
+React (verify against package.json)
+
+HTML5
+
+CSS3
+
+Project Structure
+
+JoyEvents/
+│
+├── components/     # Reusable UI components
+├── pages/          # Application pages
+├── services/       # API, authentication and storage
+├── public/         # Static assets and images
+│
+├── App.tsx
+├── index.tsx
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+
+Getting Started
+
+1. Clone the repository
+
+git clone https://github.com/hmzelhmr/JoyEvents.git
+
+2. Navigate to the project directory
+
+cd JoyEvents
+
+3. Install dependencies
+
+npm install
+
+4. Start the development server
+
+npm run dev
+
+Live Application
+
+Explore the application:
+
+https://joyevents.netlify.app/
+
+Developer
+
+Hamza Elhimri
+
+Data Science Student | Web Developer | Data Enthusiast
+
+GitHub: https://github.com/hmzelhmr
+
+JoyEvents — Making event management simpler and more accessible.
