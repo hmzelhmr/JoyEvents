@@ -1,0 +1,7 @@
+{
+  "name": "JoyEvents",
+  "description": "Application moderne de gestion d'événements : création, génération de tickets QR et scan de validation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
